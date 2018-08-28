@@ -1,6 +1,3 @@
-# Sobre
-**Escrito por** Raphael Sathler, em 28/08/2018.
-
 Esse guia ensina a criar e inserir a chave no agente do SSH no Linux. 
 
 # Conteúdo
